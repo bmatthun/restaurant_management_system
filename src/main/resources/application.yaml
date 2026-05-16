@@ -2,9 +2,9 @@ spring:
   application:
     name: bowl_handler
   datasource:
-    url: jdbc:h2:file:./data/summary;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE
-    username: sa
-    password: password
+    url: ${DB_URL:jdbc:h2:file:./data/summary;DB_CLOSE_DELAY=-1;AUTO_SERVER=TRUE}
+    username: ${DB_USERNAME:sa}
+    password: ${DB_PASSWORD:password}
     driverClassName: org.h2.Driver
   jpa:
     database-platform: org.hibernate.dialect.H2Dialect

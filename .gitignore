@@ -5,6 +5,9 @@ target/
 !**/src/test/**/target/
 data/
 
+### Secrets ###
+.env
+
 ### STS ###
 .apt_generated
 .classpath
